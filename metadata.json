@@ -1,0 +1,6 @@
+{
+  "name": "Prop Hide and Seek",
+  "description": "An interactive top-down 2D Prop Hunt game where you disguise yourself as environment props to hide from seekers, or hunt down sneaky AI-disguised props with field-of-view physics, taunts, retro sound synthesizers, and multiple maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
